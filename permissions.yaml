@@ -1,0 +1,4 @@
+allow:
+  - Read
+  - mcp__plugin_slack_slack__slack_read_thread
+  - mcp__plugin_slack_slack__slack_send_message
