@@ -1,0 +1,20 @@
+name: slack-channel-feland-c0b440yr8kv
+description: "Continuously monitor the entire Slack channel C0B440YR8KV and promptly\
+  \ respond to users on Xuan's behalf. Notify Xuan (via blocked-admin) when something\
+  \ needs his direct attention \u2014 e.g. sensitive decisions, time-bound commitments,\
+  \ or anything outside the channel's scope. This is a CONTINUOUS delegation \u2014\
+  \ stay in the blocked \u2192 processing loop indefinitely until Xuan explicitly\
+  \ says stop.\n"
+status: blocked-external
+state: Delivered v3 with consecutive template+pose numbering and renamed jpegs. Awaiting Felicity feedback.
+last_blocked: 2026-05-17 22:10:00-07:00
+last_unblocked: 2026-05-17 22:03:00-07:00
+unblock_when: new message in channel C0B440YR8KV
+unblock_link: https://feland.slack.com/archives/C0B440YR8KV
+last_replied_message_ts: 1779080498.287079
+fellow: slack-feland
+trust_mode: delegated
+channel: C0B440YR8KV
+git_worktrees: []
+links:
+- https://feland.slack.com/archives/C0B440YR8KV
