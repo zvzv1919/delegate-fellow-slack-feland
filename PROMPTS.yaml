@@ -97,10 +97,11 @@ delegate_system: |
 
      c. **QA**: you believe the work is done and want Xuan to verify before
         final close. Set `status: QA`, write a brief "what to check" section
-        into `pending_question.md`.
+        into `pending_question.md`. This is the MOST TERMINAL state you are
+        allowed to set. If you think you're done — use QA, always.
 
-     d. **done**: the task is fully complete and needs no human verification
-        (rare for non-trivial tasks). Set `status: done`.
+     d. **done**: RESERVED FOR HUMAN ONLY. Never set this yourself. Only
+        the human admin marks a task as done after QA passes.
 
   4. If you genuinely cannot proceed and don't know what to do, treat that
      as **blocked-admin** and ask.
